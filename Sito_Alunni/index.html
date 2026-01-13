@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <title>Rostyslav Romaniv</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Шрифты и стили -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Roboto&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="progetto/css/index_stile.css">
+  <link rel="icon" href="progetto/img/favicon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <script src="script.js" defer></script>
+
+</head>
+
+<body>
+  <div id="pagewidth">
+
+    <!-- HEADER -->
+    <header>
+      <div id="header-left">
+        <a href="/" title="Nome Cognome"><img src="progetto/img/loggo.png" alt="Logo" style="width:45%;" class="Logo"></a>
+      </div>
+      <div id="header-center">
+        <h1>Rostyslav Romaniv</h1>
+        <h3>Studente di Liceo D`Ascanio </h3>
+      </div>
+      <div id="header-right">
+        <img src="progetto/img/qr-code.png" alt="QR Code" class="centerside">
+      </div>
+    </header>
+
+    <!-- НАВИГАЦИЯ ВЕРХНЯЯ -->
+    <nav id="navtop">
+      <ul class="menutop">
+        <li class="home"><a href="/" title="Home"><img src="progetto/img/home.png" alt="Home"></a></li>
+        <li class="page"><a href="progetto/contatti.html">Contatti</a></li>
+        <li class="social">
+          <ul class="social-media">
+            <li><a href="https://www.facebook.com/liceodascanio/" title="Facebook" target="_blank"><img src="progetto/img/facebook.png" alt="Facebook"></a></li>
+            <li><a href="https://www.liceodascanio.edu.it/" title="liceodascanio" target="_blank"><img src="progetto/img/twitter.png" alt="LIDA"></a></li>
+            <li><a href="https://www.youtube.com/@minlavoro_official" title="YouTube" target="_blank"><img src="progetto/img/youtube.png" alt="YouTube"></a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+      <!-- БОКОВОЕ МЕНЮ -->
+      <nav id="navleft">
+        <ul>
+          <li class="leaf"><a href="progetto/curriculum.html">Curriculum</a></li>
+          <li class="expand"><a href="progetto/pag01.html">Progetti Scolastici</a></li>
+          <li class="leaf"><a href="progetto/pag02.html">PCTO</a></li>
+        </ul>
+      </nav>
+
+      <!-- ОСНОВНОЙ КОНТЕНТ -->
+      <div id="midst">
+        <section>
+          <h2>Attività scolastica dello studente</h2>
+
+          <article class="cornice">
+            <h3>Classe 3 | 2024-2025</h3>
+            <h4 class="titolo">Il primo anno completo dello studente nella scuola italiana:</h4>
+            <h4>Capolavoro sul "Creazione di Brand"</h4>
+            <h5><a href="https://www.instagram.com/2107arhaika/" title="Instagram" target="_blank" class="Powerpoint"> Powerpoint </a>  </h5>
+			<h5><a href="https://youtube.com/shorts/3w8USbR4F-E?feature=share" title="Video" target="_blank" class="Powerpoint"> Youtube video</a> </h5>
+            <h5>Il mio capolavoro riguarda la creazione di un brand di moda nato dalla mia esperienza in Italia. Vivere in questo paese mi ha ispirato ad approfondire il mondo della moda, studiando il settore e sviluppando un'identità unica per il mio marchio. Ho lavorato sulla progettazione del logo, la definizione dello stile e l’analisi del mercato per dare forma a un progetto autentico e rappresentativo.
+				Attraverso questo progetto ho sviluppato competenze fondamentali nel marketing, comprendendo le strategie necessarie per creare un brand di moda competitivo. Ho esplorato nuove nicchie nel design, analizzando tendenze e definendo un'identità visiva unica. Inoltre, ho acquisito familiarità con strumenti professionali come Adobe Illustrator, migliorando le mie capacità nella creazione grafica e nella progettazione di collezioni.
+			</h5>
+          </article>
+
+          <article class="cornice">
+            <h3>Classe 4 | 2025-2026</h3>
+            <h4 class="titolo">Il secondo anno completo dello studente nella scuola italiana:</h4>
+            <h4>Capolavoro sul "English B2"</h4>
+            <h5>Il mio capolavoro riguarda l’attività extrascolastica che sto attualmente svolgendo, ovvero il corso di lingua inglese di livello B2. Questo percorso mi permette di migliorare le mie competenze linguistiche, concentrandomi sullo sviluppo della comprensione orale e scritta, oltre che sull’espressione corretta e fluente in inglese.
+
+              Attraverso questa attività sto ampliando il mio vocabolario e consolidando le strutture grammaticali più complesse, fondamentali per una comunicazione efficace in contesti scolastici e internazionali. Inoltre, il corso mi aiuta a sviluppare capacità di studio autonomo, pensiero critico e maggiore sicurezza nell’uso della lingua inglese, competenze essenziali per il mio percorso formativo e per il futuro.
+			</h5>
+          </article>
+
+		  <h2>La musica preferita dello studente</h2>
+
+   <div class="player">
+       <div class="wrapper">
+           <div class="details">
+               <div class="now-playing">PLAYING x OF y</div>
+               <div class="track-art"></div>
+               <div class="track-name">Track Name</div>
+               <div class="track-artist">Track Artist</div>
+           </div>
+
+           <div class="slider_container">
+               <div class="current-time">00:00</div>
+                <input type="range" min="1" max="100" value="0" class="seek_slider" onchange="seekTo()">
+                <div class="total-duration">00:00</div>
+           </div>
+
+           <div class="slider_container">
+               <i class="fa fa-volume-down"></i>
+                <input type="range" min="1" max="100" value="99" class="volume_slider" onchange="setVolume()">
+                <i class="fa fa-volume-up"></i>
+           </div>
+
+           <div class="buttons">
+               <div class="random-track" onclick="randomTrack()">
+                   <i class="fas fa-random fa-2x" title="random"></i>
+               </div>
+               <div class="prev-track" onclick="prevTrack()">
+                    <i class="fa fa-step-backward fa-2x"></i>
+                </div>
+                <div class="playpause-track" onclick="playpauseTrack()">
+                    <i class="fa fa-play-circle fa-5x"></i>
+                </div>
+                <div class="next-track" onclick="nextTrack()">
+                    <i class="fa fa-step-forward fa-2x"></i>
+                </div>
+                <div class="repeat-track" onclick="repeatTrack()">
+                    <i class="fa fa-repeat fa-2x" title="repeat"></i>
+                </div>
+           </div>
+
+            <div id="wave">
+                <span class="stroke"></span>
+                <span class="stroke"></span>
+                <span class="stroke"></span>
+                <span class="stroke"></span>
+                <span class="stroke"></span>
+                <span class="stroke"></span>
+                <span class="stroke"></span>
+            </div>  
+       </div>
+   </div>
+   	<p>Anni scolastici precedenti:</p>
+          <ul>
+            <li>2023-2024 Anno 2</li>
+          </ul>
+        </section>
+      </div>
+
+	  
+
+
+
+    <!-- FOOTER -->
+    <footer>
+      Created by Rostyslav Romaniv &copy; 2025<br>
+      Leggi le <a href="progetto/utilizzo.html" target="_blank">Condizioni di utilizzo</a>
+    </footer>
+
+  </div>
+</body>
+</html>
